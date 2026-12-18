@@ -1,0 +1,31 @@
+{
+  "name": "pi-user-prompt-style",
+  "version": "0.1.0",
+  "description": "Clean background-free user message styling with customizable marker (dots, symbols, emojis) and multi-line tree guide rails for Pi",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "tui",
+    "theme"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  }
+}
